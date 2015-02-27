@@ -15,8 +15,17 @@ All of them inherit from `Tree<T>`, with `BinarySearchTree<T>` and `RBTree<T>` i
 
 ### Sample usage for key-value trees
     var myBTree = new BTree<int, Person>(5);'// BTree of order 5
+    
     myBTree.Add(10, new Person("Tim"));
     myBTree.Add(19, new Person("Bob"));
     myBTree.Contains(19); // true
     var person = myBTree.GetValue(10); // returns Tim
     
+### Sample usage for priority queue
+Priority queue is implemented as min binary heap, least element is at the top.
+
+    var queue = new PriorityQueue<int, Person>();
+    queue.Add(10, new Person("Tim"));
+    queue.Add(6, new Person("Bob"));
+    queue.PeekTop(); // returns Bob
+    queue.ExtractTop(); // returns Bob, Tim is not at the top

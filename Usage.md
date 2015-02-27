@@ -28,4 +28,4 @@ Priority queue is implemented as min binary heap, least element is at the top.
     queue.Add(10, new Person("Tim"));
     queue.Add(6, new Person("Bob"));
     queue.PeekTop(); // returns Bob
-    queue.ExtractTop(); // returns Bob, Tim is not at the top
+    queue.ExtractTop(); // returns Bob, Tim is now at the top
